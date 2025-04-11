@@ -159,6 +159,7 @@ namespace {
 
 WRAP_CUSTOM {
   _class
-      .def("InstallStageBooleanListener",&G4BooleanSolid::InstallStageBooleanListener);
+      .def("InstallStageBooleanListener",&G4BooleanSolid::InstallStageBooleanListener)
+      .def("InstallStageXformListener",&G4BooleanSolid::InstallStageXformListener);
 }
 }
