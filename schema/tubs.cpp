@@ -308,7 +308,6 @@ void pxr::G4Tubs::Update() {
     float sPhif = float(sPhi);
     float dPhif = float(dPhi);
     int nslicei = int(nslice);
-    std::cout << "nslice " << nslicei << std::endl;
 
     float tolerance = 1e4;
     float dPhifRounded = std::round(dPhif * tolerance);
