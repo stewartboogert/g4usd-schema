@@ -179,3 +179,15 @@ PXR_NAMESPACE_CLOSE_SCOPE
 // 'PXR_NAMESPACE_OPEN_SCOPE', 'PXR_NAMESPACE_CLOSE_SCOPE'.
 // ===================================================================== //
 // --(BEGIN CUSTOM CODE)--
+
+#include "Polygon.h"
+#include "PolygonSoup.h"
+
+void pxr::G4CutTubs::Update() {
+    TF_STATUS("pxr::G4CutTubs::Update()");
+    auto ps = PolygonSoup();
+
+    auto p = Polygon();
+    p.print();
+    ps.add(p);
+}

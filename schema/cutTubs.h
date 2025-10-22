@@ -207,6 +207,7 @@ public:
     //  - Close the include guard with #endif
     // ===================================================================== //
     // --(BEGIN CUSTOM CODE)--
+    virtual void Update() override;
 };
 
 PXR_NAMESPACE_CLOSE_SCOPE

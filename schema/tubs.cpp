@@ -253,9 +253,11 @@ PXR_NAMESPACE_CLOSE_SCOPE
 // --(BEGIN CUSTOM CODE)--
 
 #include <iostream>
-#include "pxr/usd/usd/notice.h"
-#include "SurfaceMesh.h"
 
+#include "pxr/usd/usd/notice.h"
+#include "pxr/base/tf/diagnostic.h"
+
+#include "SurfaceMesh.h"
 
 #include <CGAL/Surface_mesh.h>
 #include <CGAL/Polygon_mesh_processing/stitch_borders.h>
@@ -290,6 +292,8 @@ void pxr::G4Tubs::InstallUpdateListener() {
 }
 
 void pxr::G4Tubs::Update() {
+    TF_STATUS("pxr::G4Tubs::Update()");
+
     double rMin;
     double rMax;
     double z;
