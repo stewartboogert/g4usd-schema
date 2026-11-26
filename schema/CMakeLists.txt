@@ -67,6 +67,7 @@ pxr_plugin(${PXR_PACKAGE}
 
 	CPPFILES
 		surfaceMesh.cpp
+		geometry.cpp
 
 		RESOURCE_FILES
 		generatedSchema.usda

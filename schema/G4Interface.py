@@ -22,6 +22,28 @@ class Box(SetColorAlphaMixin) :
         self.prim.GetYAttr().Set(self.y)
         self.prim.GetZAttr().Set(self.z)
 
+class Tubs(SetColorAlphaMixin) :
+
+    def __init__(self, name="tubs", rmin=0, rmax=100, z=100, sphi=0, dphi=360, nslice=16):
+
+        self.name = name
+        self.rmin = rmin
+        self.rmax = rmax
+        self.z = z
+        self.sphi = sphi
+        self.dphi = dphi
+        self.nslice = nslice
+
+        self.stage = Usd.Stage.CreateInMemory()
+        self.prim = G4.Tubs.Define(self.stage,"/"+self.name)
+        self.prim.InstallUpdateListener()
+        self.prim.GetRMinAttr().Set(self.rmin)
+        self.prim.GetRMaxAttr().Set(self.rmax)
+        self.prim.GetZAttr().Set(self.z)
+        self.prim.GetSPhiAttr().Set(self.sphi)
+        self.prim.GetDPhiAttr().Set(self.dphi)
+        self.prim.GetNsliceAttr().Set(self.nslice)
+
 class Logical:
     def __init__(self, name, solid, pvs=[], material=None):
         self.name = name
